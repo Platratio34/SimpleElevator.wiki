@@ -1,0 +1,2 @@
+For users to use an elevator a sign must be set as an interface using `/elev make <elevator>`.
+To use the interface, right clicks on the sign, and a inventory GUI will open with one item per floor. The item for each floor is determined by the `icon` property of the floor, and the name is the `name` property. The purple text underneath, lore text, is the floor number. To go to a floor click on the item representing the floor you want to go to. To cancel the interaction press escape.
